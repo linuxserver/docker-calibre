@@ -15,7 +15,6 @@ ENV \
   HOME="/config" \
   TITLE="Calibre" \
   QTWEBENGINE_DISABLE_SANDBOX="1" \
-  NO_GAMEPAD=true \
   PIXELFLUX_WAYLAND=true
 
 RUN \
