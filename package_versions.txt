@@ -55,13 +55,13 @@ cryptography                                                                  49
 curl                                                                          8.5.0-2ubuntu10.9                      deb                         
 dario.cat/mergo                                                               v1.0.2                                 go-module  (+1 duplicate)   
 dash                                                                          0.5.12-6ubuntu5                        deb                         
-dbus                                                                          1.14.10-4ubuntu4.1                     deb                         
-dbus-bin                                                                      1.14.10-4ubuntu4.1                     deb                         
-dbus-daemon                                                                   1.14.10-4ubuntu4.1                     deb                         
+dbus                                                                          1.14.10-4ubuntu4.2                     deb                         
+dbus-bin                                                                      1.14.10-4ubuntu4.2                     deb                         
+dbus-daemon                                                                   1.14.10-4ubuntu4.2                     deb                         
 dbus-python                                                                   1.3.2                                  python                      
-dbus-session-bus-common                                                       1.14.10-4ubuntu4.1                     deb                         
-dbus-system-bus-common                                                        1.14.10-4ubuntu4.1                     deb                         
-dbus-x11                                                                      1.14.10-4ubuntu4.1                     deb                         
+dbus-session-bus-common                                                       1.14.10-4ubuntu4.2                     deb                         
+dbus-system-bus-common                                                        1.14.10-4ubuntu4.2                     deb                         
+dbus-x11                                                                      1.14.10-4ubuntu4.2                     deb                         
 dconf-gsettings-backend                                                       0.40.0-4ubuntu0.1                      deb                         
 dconf-service                                                                 0.40.0-4ubuntu0.1                      deb                         
 debconf                                                                       1.5.86ubuntu1                          deb                         
@@ -758,7 +758,7 @@ libcurl4t64                                                                   8.
 libdatrie1                                                                    0.2.13-3build1                         deb                         
 libdav1d7                                                                     1.4.1-1build1                          deb                         
 libdb5.3t64                                                                   5.3.28+dfsg2-7                         deb                         
-libdbus-1-3                                                                   1.14.10-4ubuntu4.1                     deb                         
+libdbus-1-3                                                                   1.14.10-4ubuntu4.2                     deb                         
 libdconf1                                                                     0.40.0-4ubuntu0.1                      deb                         
 libdebconfclient0                                                             0.271ubuntu3                           deb                         
 libdecor-0-0                                                                  0.2.2-1build2                          deb                         
