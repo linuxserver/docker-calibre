@@ -1,9 +1,9 @@
 NAME                             VERSION                                TYPE                         
 adduser                          3.153ubuntu1                           deb                           
 adwaita-icon-theme               50.0-1                                 deb                           
-apt                              3.2.1ubuntu0.1                         deb                           
-apt-transport-https              3.2.1ubuntu0.1                         deb                           
-apt-utils                        3.2.1ubuntu0.1                         deb                           
+apt                              3.2.2ubuntu0.1                         deb                           
+apt-transport-https              3.2.2ubuntu0.1                         deb                           
+apt-utils                        3.2.2ubuntu0.1                         deb                           
 at-spi2-common                   2.60.4-0ubuntu0.1                      deb                           
 at-spi2-core                     2.60.4-0ubuntu0.1                      deb                           
 autocommand                      2.2.2                                  python        (+1 duplicate)  
@@ -33,8 +33,8 @@ cpp-x86-64-linux-gnu             4:15.2.0-5ubuntu1                      deb
 cron                             3.0pl1-200ubuntu1                      deb                           
 cron-daemon-common               3.0pl1-200ubuntu1                      deb                           
 cryptography                     46.0.5                                 python                        
-cups-client                      2.4.16-1ubuntu1.3                      deb                           
-cups-common                      2.4.16-1ubuntu1.3                      deb                           
+cups-client                      2.4.16-1ubuntu1.6                      deb                           
+cups-common                      2.4.16-1ubuntu1.6                      deb                           
 curl                             8.18.0-1ubuntu2.8                      deb                           
 dash                             0.5.12-12ubuntu3                       deb                           
 dbus                             1.16.2-2ubuntu4.1                      deb                           
@@ -51,7 +51,7 @@ debianutils                      5.23.2build1                           deb
 desktop-file-utils               0.28-1build1                           deb                           
 dictionaries-common              1.31.4                                 deb                           
 diffutils                        1:3.12-1ubuntu0.1                      deb                           
-dirmngr                          2.4.8-4ubuntu3.1                       deb                           
+dirmngr                          2.4.8-4ubuntu3.2                       deb                           
 distro                           1.9.0                                  python                        
 distro-info-data                 2026.10.12-0ubuntu0.26.04.1            deb                           
 dmidecode                        3.6-2ubuntu1                           deb                           
@@ -78,7 +78,7 @@ foot                             1.25.0-1                               deb
 fuse-overlayfs                   1.14-1build2                           deb                           
 fuse3                            3.18.2-1                               deb                           
 gcc-15-base                      15.2.0-16ubuntu1                       deb                           
-gcc-16-base                      16-20260322-1ubuntu1                   deb                           
+gcc-16-base                      16-20260322-1ubuntu1.1                 deb                           
 gir1.2-atk-1.0                   2.60.4-0ubuntu0.1                      deb                           
 gir1.2-atspi-2.0                 2.60.4-0ubuntu0.1                      deb                           
 gir1.2-freedesktop               1.86.0-6build1                         deb                           
@@ -103,19 +103,19 @@ glycin-loaders                   2.1.5+ds-0ubuntu0.2                    deb
 glycin-thumbnailers              2.1.5+ds-0ubuntu0.2                    deb                           
 gnome-themes-extra-data          3.28-5                                 deb                           
 gnu-coreutils                    9.7-3ubuntu2.1                         deb                           
-gnupg                            2.4.8-4ubuntu3.1                       deb                           
-gnupg-l10n                       2.4.8-4ubuntu3.1                       deb                           
-gnupg-utils                      2.4.8-4ubuntu3.1                       deb                           
+gnupg                            2.4.8-4ubuntu3.2                       deb                           
+gnupg-l10n                       2.4.8-4ubuntu3.2                       deb                           
+gnupg-utils                      2.4.8-4ubuntu3.2                       deb                           
 golang.org/x/sys                 v0.48.0                                go-module                     
 golang.org/x/term                v0.46.0                                go-module                     
 gopkg.in/tomb.v2                 v2.0.0-20161208151619-d5d1b5820637     go-module                     
 gopkg.in/yaml.v2                 v2.4.0                                 go-module                     
 gopkg.in/yaml.v3                 v3.0.1                                 go-module                     
-gpg                              2.4.8-4ubuntu3.1                       deb                           
-gpg-agent                        2.4.8-4ubuntu3.1                       deb                           
-gpg-wks-client                   2.4.8-4ubuntu3.1                       deb                           
-gpgconf                          2.4.8-4ubuntu3.1                       deb                           
-gpgsm                            2.4.8-4ubuntu3.1                       deb                           
+gpg                              2.4.8-4ubuntu3.2                       deb                           
+gpg-agent                        2.4.8-4ubuntu3.2                       deb                           
+gpg-wks-client                   2.4.8-4ubuntu3.2                       deb                           
+gpgconf                          2.4.8-4ubuntu3.2                       deb                           
+gpgsm                            2.4.8-4ubuntu3.2                       deb                           
 gpgv                             2.4.8-4ubuntu3.1                       deb                           
 gradle-wrapper                   UNKNOWN                                java-archive                  
 grep                             3.12-1                                 deb                           
@@ -165,7 +165,7 @@ libao4                           1.2.2+20180113-1.2ubuntu2              deb
 libaom3                          3.13.1-2ubuntu0.1                      deb                           
 libapparmor1                     5.0.2-0ubuntu1~26.04.1                 deb                           
 libappstream5                    1.1.2-1                                deb                           
-libapt-pkg7.0                    3.2.1ubuntu0.1                         deb                           
+libapt-pkg7.0                    3.2.2ubuntu0.1                         deb                           
 libarchive13t64                  3.8.5-1ubuntu2.3                       deb                           
 libasound2-data                  1.2.15.3-1ubuntu1.3                    deb                           
 libasound2t64                    1.2.15.3-1ubuntu1.3                    deb                           
@@ -175,7 +175,7 @@ libasyncns0                      0.8-7                                  deb
 libatasmart4                     0.19-6                                 deb                           
 libatk-bridge2.0-0t64            2.60.4-0ubuntu0.1                      deb                           
 libatk1.0-0t64                   2.60.4-0ubuntu0.1                      deb                           
-libatomic1                       16-20260322-1ubuntu1                   deb                           
+libatomic1                       16-20260322-1ubuntu1.1                 deb                           
 libatspi2.0-0t64                 2.60.4-0ubuntu0.1                      deb                           
 libattr1                         1:2.5.2-4ubuntu0.1                     deb                           
 libaudit-common                  1:4.1.2-1ubuntu0.1                     deb                           
@@ -201,9 +201,9 @@ libbsd0                          0.12.2-2build2                         deb
 libbytesize-common               2.12-1                                 deb                           
 libbytesize1                     2.12-1                                 deb                           
 libbz2-1.0                       1.0.8-6ubuntu0.1                       deb                           
-libc-bin                         2.43-2ubuntu2.7                        deb                           
-libc-gconv-modules-extra         2.43-2ubuntu2.7                        deb                           
-libc6                            2.43-2ubuntu2.7                        deb                           
+libc-bin                         2.43-2ubuntu2.8                        deb                           
+libc-gconv-modules-extra         2.43-2ubuntu2.8                        deb                           
+libc6                            2.43-2ubuntu2.8                        deb                           
 libcairo-gobject2                1.18.4-3                               deb                           
 libcairo2                        1.18.4-3                               deb                           
 libcap-ng0                       0.8.5-4build5                          deb                           
@@ -214,7 +214,7 @@ libcolord2                       1.4.8-3                                deb
 libcom-err2                      1.47.2-3ubuntu4                        deb                           
 libcrypt1                        1:4.5.1-1                              deb                           
 libcryptsetup12                  2:2.8.4-1ubuntu4                       deb                           
-libcups2t64                      2.4.16-1ubuntu1.3                      deb                           
+libcups2t64                      2.4.16-1ubuntu1.6                      deb                           
 libcurl3t64-gnutls               8.18.0-1ubuntu2.8                      deb                           
 libcurl4t64                      8.18.0-1ubuntu2.8                      deb                           
 libdatrie1                       0.2.14-1                               deb                           
@@ -245,7 +245,7 @@ libev4t64                        1:4.33-2.1build2                       deb
 libevdev2                        1.13.6+dfsg-1                          deb                           
 libexo-2-0                       4.20.0-1build1                         deb                           
 libexo-common                    4.20.0-1build1                         deb                           
-libexpat1                        2.7.4-1ubuntu0.4                       deb                           
+libexpat1                        2.7.4-1ubuntu0.5                       deb                           
 libext2fs2t64                    1.47.2-3ubuntu4                        deb                           
 libfcft4t64                      3.3.2-1                                deb                           
 libfcitx-config4                 1:4.2.9.9-2.1                          deb                           
@@ -263,7 +263,7 @@ libfribidi0                      1.0.16-5                               deb
 libfuse3-4                       3.18.2-1                               deb                           
 libfyaml0                        0.9.4-1                                deb                           
 libgbm1                          26.2.4-1ubuntu1~26.04.1                deb                           
-libgcc-s1                        16-20260322-1ubuntu1                   deb                           
+libgcc-s1                        16-20260322-1ubuntu1.1                 deb                           
 libgck-2-2                       4.4.0.1-8                              deb                           
 libgcr-4-4                       4.4.0.1-8                              deb                           
 libgcrypt20                      1.12.0-2ubuntu1.1                      deb                           
@@ -289,7 +289,7 @@ libglx0                          1.7.0-3                                deb
 libglycin-2-0                    2.1.5+ds-0ubuntu0.2                    deb                           
 libgmp10                         2:6.3.0+dfsg-5ubuntu2                  deb                           
 libgnutls30t64                   3.8.12-2ubuntu1.1                      deb                           
-libgomp1                         16-20260322-1ubuntu1                   deb                           
+libgomp1                         16-20260322-1ubuntu1.1                 deb                           
 libgoogle-glog0v6t64             0.6.0-3                                deb                           
 libgpg-error0                    1.58-2                                 deb                           
 libgpgme45                       2.0.1-2ubuntu0.1                       deb                           
@@ -303,13 +303,13 @@ libgtk-layer-shell0              0.10.0-1                               deb
 libgudev-1.0-0                   1:238-7build1                          deb                           
 libharfbuzz-gobject0             12.3.2-2                               deb                           
 libharfbuzz0b                    12.3.2-2                               deb                           
-libheif-plugin-aomdec            1.21.2-3ubuntu0.7                      deb                           
-libheif1                         1.21.2-3ubuntu0.7                      deb                           
+libheif-plugin-aomdec            1.21.2-3ubuntu0.8                      deb                           
+libheif1                         1.21.2-3ubuntu0.8                      deb                           
 libhogweed6t64                   3.10.2-1                               deb                           
 libhunspell-1.7-0                1.7.2+really1.7.2-11                   deb                           
 libhwy1t64                       1.3.0-2                                deb                           
 libice6                          2:1.1.1-1build1                        deb                           
-libicu78                         78.2-2ubuntu1                          deb                           
+libicu78                         78.2-2ubuntu1.1                        deb                           
 libidn2-0                        2.3.8-4build1                          deb                           
 libigdgmm12                      22.9.0+ds1-1                           deb                           
 libinput-bin                     1.31.1-1ubuntu1.2                      deb                           
@@ -374,7 +374,7 @@ libonig5                         6.9.10-1build1                         deb
 libopencc-data                   1.1.9+ds1-4build1                      deb                           
 libopencc1.1                     1.1.9+ds1-4build1                      deb                           
 libopengl0                       1.7.0-3                                deb                           
-libopenjp2-7                     2.5.4-1ubuntu0.1                       deb                           
+libopenjp2-7                     2.5.4-1ubuntu0.2                       deb                           
 libopus0                         1.6.1-1                                deb                           
 libp11-kit0                      0.26.2-2                               deb                           
 libpackagekit-glib2-18           1.3.4-3ubuntu1.2                       deb                           
@@ -387,7 +387,7 @@ libpango-1.0-0                   1.57.0-1                               deb
 libpangocairo-1.0-0              1.57.0-1                               deb                           
 libpangoft2-1.0-0                1.57.0-1                               deb                           
 libpangoxft-1.0-0                1.57.0-1                               deb                           
-libparted2t64                    3.6-6                                  deb                           
+libparted2t64                    3.6-6ubuntu0.1                         deb                           
 libpcaudio0                      1.3-1build1                            deb                           
 libpci3                          1:3.14.0-1build2                       deb                           
 libpciaccess0                    0.18.1-1ubuntu4.1                      deb                           
@@ -402,7 +402,7 @@ libpng16-16t64                   1.6.57-1ubuntu0.1                      deb
 libpolkit-agent-1-0              127-2ubuntu1.1                         deb                           
 libpolkit-gobject-1-0            127-2ubuntu1.1                         deb                           
 libpoppler156                    26.01.0-2ubuntu0.3                     deb                           
-libpopt0                         1.19+dfsg-2build1                      deb                           
+libpopt0                         1.19+dfsg-2ubuntu0.26.04.1             deb                           
 libpresage-data                  0.9.1-2.6ubuntu3                       deb                           
 libpresage1v5                    0.9.1-2.6ubuntu3                       deb                           
 libproc2-0                       2:4.0.4-9ubuntu1                       deb                           
@@ -445,7 +445,7 @@ libsimdutf31                     8.0.0-1                                deb
 libsm6                           2:1.2.6-1build1                        deb                           
 libsmartcols1                    2.41.3-3ubuntu2.4                      deb                           
 libsnappy1v5                     1.2.2-2                                deb                           
-libsndfile1                      1.2.2-4ubuntu0.26.04.1                 deb                           
+libsndfile1                      1.2.2-4ubuntu0.26.04.2                 deb                           
 libsonic0                        0.2.0-13build2                         deb                           
 libspa-0.2-modules               1.6.2-1ubuntu1.3                       deb                           
 libspeechd-module0               0.12.1-2ubuntu1                        deb                           
@@ -456,7 +456,7 @@ libss2                           1.47.2-3ubuntu4                        deb
 libssh2-1t64                     1.11.1-1ubuntu0.26.04.4                deb                           
 libssl3t64                       3.5.5-1ubuntu3.8                       deb                           
 libstartup-notification0         0.12-8build1                           deb                           
-libstdc++6                       16-20260322-1ubuntu1                   deb                           
+libstdc++6                       16-20260322-1ubuntu1.1                 deb                           
 libstemmer0d                     3.0.1-1                                deb                           
 libsystemd-shared                259.9-0ubuntu0.1                       deb                           
 libsystemd0                      259.9-0ubuntu0.1                       deb                           
@@ -539,7 +539,7 @@ libxfconf-0-3                    4.20.0-1build1                         deb
 libxfixes3                       1:6.0.0-2build2                        deb                           
 libxfont2                        1:2.0.6-2ubuntu0.2                     deb                           
 libxft2                          2.3.6-1build2                          deb                           
-libxi6                           2:1.8.2-2ubuntu0.26.04.1               deb                           
+libxi6                           2:1.8.2-2ubuntu0.26.04.2               deb                           
 libxinerama1                     2:1.1.4-3build2                        deb                           
 libxkbcommon-dev                 1.13.1-1                               deb                           
 libxkbcommon-x11-0               1.13.1-1                               deb                           
@@ -564,10 +564,10 @@ libxxf86vm1                      1:1.1.4-2                              deb
 libxxhash0                       0.8.3-2build1                          deb                           
 libyaml-cpp0.8                   0.8.0+dfsg-9                           deb                           
 libz3-4                          4.13.3-1build1                         deb                           
-libzstd1                         1.5.7+dfsg-3                           deb                           
-locales                          2.43-2ubuntu2.7                        deb                           
+libzstd1                         1.5.7+dfsg-3ubuntu0.1                  deb                           
+locales                          2.43-2ubuntu2.8                        deb                           
 login                            1:4.16.0-2+really2.41.3-3ubuntu2.4     deb                           
-login.defs                       1:4.17.4-2ubuntu3                      deb                           
+login.defs                       1:4.17.4-2ubuntu3.1                    deb                           
 logsave                          1.47.2-3ubuntu4                        deb                           
 lsb-release                      12.1-2build1                           deb                           
 lsof                             4.99.4+dfsg-2build2                    deb                           
@@ -592,8 +592,8 @@ openssl                          3.5.5-1ubuntu3.8                       deb
 openssl-provider-legacy          3.5.5-1ubuntu3.8                       deb                           
 packagekit                       1.3.4-3ubuntu1.2                       deb                           
 packaging                        24.2                                   python                        
-parted                           3.6-6                                  deb                           
-passwd                           1:4.17.4-2ubuntu3                      deb                           
+parted                           3.6-6ubuntu0.1                         deb                           
+passwd                           1:4.17.4-2ubuntu3.1                    deb                           
 pci.ids                          0.0~2026.02.12-1                       deb                           
 pciutils                         1:3.14.0-1build2                       deb                           
 perl                             5.40.1-7ubuntu0.5                      deb                           
@@ -676,7 +676,7 @@ sudo-common                      1.2ubuntu                              deb
 systemd                          259.9-0ubuntu0.1                       deb                           
 systemd-sysv                     259.9-0ubuntu0.1                       deb                           
 sysvinit-utils                   3.15-5ubuntu1                          deb                           
-tar                              1.35+dfsg-4ubuntu0.4                   deb                           
+tar                              1.35+dfsg-4ubuntu0.5                   deb                           
 tomli                            2.0.1                                  python                        
 tree                             2.3.1-1                                deb                           
 typeguard                        4.3.0                                  python                        
@@ -695,7 +695,7 @@ vim-common                       2:9.1.2141-1ubuntu4.10                 deb
 vim-tiny                         2:9.1.2141-1ubuntu4.10                 deb                           
 vulkan-tools                     1.4.341.0+dfsg1-1                      deb                           
 wadllib                          2.0.0                                  python                        
-wget                             1.25.0-2ubuntu4.4                      deb                           
+wget                             1.25.0-2ubuntu4.5                      deb                           
 wheel                            0.45.1                                 python                        
 wl-clipboard                     2.2.1-2build1                          deb                           
 x11-apps                         7.7+11build4                           deb                           
@@ -726,4 +726,4 @@ zip                              3.0-15ubuntu3.1                        deb
 zipp                             3.19.2                                 python                        
 zipp                             3.23.0                                 python                        
 zlib1g                           1:1.3.dfsg+really1.3.1-1ubuntu3.2      deb                           
-zstd                             1.5.7+dfsg-3                           deb                           
+zstd                             1.5.7+dfsg-3ubuntu0.1                  deb                           
